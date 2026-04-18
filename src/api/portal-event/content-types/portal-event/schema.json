@@ -1,0 +1,47 @@
+{
+  "kind": "collectionType",
+  "collectionName": "portal_events",
+  "info": {
+    "singularName": "portal-event",
+    "pluralName": "portal-events",
+    "displayName": "Portal Event",
+    "description": "Anonymous interaction stream for owner analytics dashboards — no PII"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "venue": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::venue.venue",
+      "required": true
+    },
+    "eventType": {
+      "type": "enumeration",
+      "enum": [
+        "venue_view",
+        "phone_click",
+        "booking_click",
+        "website_click",
+        "directions_click",
+        "review_submit"
+      ],
+      "required": true
+    },
+    "sessionId": {
+      "type": "string"
+    },
+    "city": {
+      "type": "string"
+    },
+    "referrer": {
+      "type": "string"
+    },
+    "device": {
+      "type": "enumeration",
+      "enum": ["mobile", "tablet", "desktop"]
+    }
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "kind": "collectionType",
+  "collectionName": "therapists",
+  "info": {
+    "singularName": "therapist",
+    "pluralName": "therapists",
+    "displayName": "Therapist",
+    "description": "SEO moat — no competitor has therapist-centred pages. ~70 named therapists seeded Thu."
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "name": {
+      "type": "string",
+      "required": true
+    },
+    "slug": {
+      "type": "uid",
+      "targetField": "name",
+      "required": true
+    },
+    "bio": {
+      "type": "richtext"
+    },
+    "photo": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": ["images"]
+    },
+    "qualifications": {
+      "type": "json"
+    },
+    "yearsExperience": {
+      "type": "integer"
+    },
+    "specialties": {
+      "type": "relation",
+      "relation": "manyToMany",
+      "target": "api::service-type.service-type"
+    },
+    "conditionsTreated": {
+      "type": "relation",
+      "relation": "manyToMany",
+      "target": "api::condition.condition"
+    },
+    "venues": {
+      "type": "relation",
+      "relation": "manyToMany",
+      "target": "api::venue.venue",
+      "inversedBy": "therapists"
+    },
+    "languagesSpoken": {
+      "type": "json"
+    },
+    "metaTitle": {
+      "type": "string",
+      "maxLength": 70
+    },
+    "metaDescription": {
+      "type": "string",
+      "maxLength": 170
+    }
+  }
+}

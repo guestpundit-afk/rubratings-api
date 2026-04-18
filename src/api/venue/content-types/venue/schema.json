@@ -1,0 +1,259 @@
+{
+  "kind": "collectionType",
+  "collectionName": "venues",
+  "info": {
+    "singularName": "venue",
+    "pluralName": "venues",
+    "displayName": "Venue",
+    "description": "Massage parlours, spas, remedial clinics — 137 seed from brand alignment doc"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "name": {
+      "type": "string",
+      "required": true,
+      "minLength": 2,
+      "maxLength": 120
+    },
+    "slug": {
+      "type": "uid",
+      "targetField": "name",
+      "required": true
+    },
+    "address": {
+      "type": "text",
+      "required": true
+    },
+    "streetAddress": {
+      "type": "text"
+    },
+    "suburb": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::suburb.suburb",
+      "required": true
+    },
+    "city": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::city.city",
+      "required": true
+    },
+    "latitude": {
+      "type": "decimal"
+    },
+    "longitude": {
+      "type": "decimal"
+    },
+    "googlePlaceId": {
+      "type": "string",
+      "unique": true
+    },
+    "nearestTransit": {
+      "type": "string"
+    },
+    "parkingNote": {
+      "type": "string"
+    },
+    "premiumAddress": {
+      "type": "boolean",
+      "default": false
+    },
+    "phone": {
+      "type": "string",
+      "regex": "^\\+?[0-9\\s()-]{8,}$"
+    },
+    "email": {
+      "type": "email"
+    },
+    "website": {
+      "type": "string",
+      "regex": "^https?://"
+    },
+    "hours": {
+      "type": "component",
+      "repeatable": false,
+      "component": "shared.hours"
+    },
+    "pricing": {
+      "type": "component",
+      "repeatable": true,
+      "component": "shared.pricing"
+    },
+    "social": {
+      "type": "component",
+      "repeatable": false,
+      "component": "shared.social-links"
+    },
+    "priceMin": {
+      "type": "integer"
+    },
+    "priceMax": {
+      "type": "integer"
+    },
+    "serviceTypes": {
+      "type": "relation",
+      "relation": "manyToMany",
+      "target": "api::service-type.service-type"
+    },
+    "conditionsTreated": {
+      "type": "relation",
+      "relation": "manyToMany",
+      "target": "api::condition.condition"
+    },
+    "therapists": {
+      "type": "relation",
+      "relation": "manyToMany",
+      "target": "api::therapist.therapist",
+      "mappedBy": "venues"
+    },
+    "namedTherapistCount": {
+      "type": "integer",
+      "default": 0
+    },
+    "clusters": {
+      "type": "relation",
+      "relation": "manyToMany",
+      "target": "api::cluster.cluster"
+    },
+    "healthFundStatus": {
+      "type": "enumeration",
+      "enum": ["confirmed", "probable", "no"],
+      "required": true,
+      "default": "no"
+    },
+    "healthFundProviders": {
+      "type": "json"
+    },
+    "bookingPlatform": {
+      "type": "enumeration",
+      "enum": ["fresha", "mindbody", "classpass", "website-only", "phone-only", "walk-in"],
+      "required": true,
+      "default": "phone-only"
+    },
+    "freshaUrl": {
+      "type": "string",
+      "regex": "^https://(?:book|app)\\.fresha"
+    },
+    "mindbodyUrl": {
+      "type": "string",
+      "regex": "^https://.*\\.mindbody"
+    },
+    "classpassUrl": {
+      "type": "string"
+    },
+    "brandArchetype": {
+      "type": "enumeration",
+      "enum": [
+        "wellness-sanctuary",
+        "clinical-remedial",
+        "cultural-traditional",
+        "neighbourhood-staple",
+        "experience-destination"
+      ]
+    },
+    "fitScore": {
+      "type": "integer",
+      "min": 0,
+      "max": 100
+    },
+    "tier": {
+      "type": "enumeration",
+      "enum": ["A", "B", "C", "coverage-only"],
+      "required": true,
+      "default": "coverage-only"
+    },
+    "signatureRitual": {
+      "type": "string",
+      "maxLength": 80
+    },
+    "signatureRitualDescription": {
+      "type": "text",
+      "maxLength": 400
+    },
+    "signaturePhoto": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": ["images"]
+    },
+    "description": {
+      "type": "richtext"
+    },
+    "images": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": ["images"]
+    },
+    "reviews": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::review.review",
+      "mappedBy": "venue"
+    },
+    "ratingAverage": {
+      "type": "decimal"
+    },
+    "ratingCount": {
+      "type": "integer",
+      "default": 0
+    },
+    "owner": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::venue-owner.venue-owner",
+      "inversedBy": "venues"
+    },
+    "outreachStage": {
+      "type": "enumeration",
+      "enum": [
+        "not-contacted",
+        "researched",
+        "contacted",
+        "replied",
+        "demo-booked",
+        "trial",
+        "paying",
+        "declined",
+        "lost"
+      ],
+      "default": "not-contacted"
+    },
+    "outreachNotes": {
+      "type": "text"
+    },
+    "verificationStatus": {
+      "type": "enumeration",
+      "enum": ["unverified", "auto-verified", "manually-verified", "owner-claimed"],
+      "default": "unverified"
+    },
+    "googleMapsId": {
+      "type": "string"
+    },
+    "googleMapsUrl": {
+      "type": "string"
+    },
+    "source": {
+      "type": "enumeration",
+      "enum": [
+        "brand-alignment-2026",
+        "google-maps",
+        "manual-entry",
+        "user-submission",
+        "owner-submission"
+      ],
+      "required": true,
+      "default": "brand-alignment-2026"
+    },
+    "metaTitle": {
+      "type": "string",
+      "maxLength": 70
+    },
+    "metaDescription": {
+      "type": "string",
+      "maxLength": 170
+    }
+  }
+}

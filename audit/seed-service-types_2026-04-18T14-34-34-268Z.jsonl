@@ -1,0 +1,202 @@
+{"ts":"2026-04-18T14:34:40.862Z","event":"service-type-created","slug":"thai-massage","documentId":"ff7pvlzbdw5ghpm5sz1mofq3"}
+{"ts":"2026-04-18T14:34:40.878Z","event":"service-type-created","slug":"remedial-massage","documentId":"kmy9n47so9mc1dnr7zkikj56"}
+{"ts":"2026-04-18T14:34:40.894Z","event":"service-type-created","slug":"deep-tissue","documentId":"s56t3dz62tp8kdgcxibrdwim"}
+{"ts":"2026-04-18T14:34:40.906Z","event":"service-type-created","slug":"chinese-massage","documentId":"q73igt6bfbjm025le0ns7vqi"}
+{"ts":"2026-04-18T14:34:40.922Z","event":"service-type-created","slug":"swedish-massage","documentId":"xc5d8heveig34d189dpsz2ny"}
+{"ts":"2026-04-18T14:34:40.935Z","event":"service-type-created","slug":"sports-massage","documentId":"s9g3h88udrc39szuwqf7t9uo"}
+{"ts":"2026-04-18T14:34:40.947Z","event":"service-type-created","slug":"hot-stone","documentId":"x6zegmwui9ht3l6c2j4qbgxc"}
+{"ts":"2026-04-18T14:34:40.963Z","event":"service-type-created","slug":"pregnancy-massage","documentId":"p2ybzen7yzsfw8pm6hm6szje"}
+{"ts":"2026-04-18T14:34:40.978Z","event":"service-type-created","slug":"lymphatic-drainage","documentId":"shojx9bmdy2oy1amg82qoqtk"}
+{"ts":"2026-04-18T14:34:40.991Z","event":"service-type-created","slug":"reflexology","documentId":"xupee4w24omrgxmdk0ww0fmg"}
+{"ts":"2026-04-18T14:34:41.398Z","event":"venue-linked","venue":"Grand Royal Thai Massage","added":["thai-massage","reflexology"]}
+{"ts":"2026-04-18T14:34:41.601Z","event":"venue-linked","venue":"Zentara Thai Massage","added":["thai-massage"]}
+{"ts":"2026-04-18T14:34:41.788Z","event":"venue-linked","venue":"Grand Sydney Thai Massage","added":["thai-massage","deep-tissue"]}
+{"ts":"2026-04-18T14:34:41.944Z","event":"venue-linked","venue":"Thai Royal Massage","added":["thai-massage"]}
+{"ts":"2026-04-18T14:34:42.084Z","event":"venue-linked","venue":"The 4-Elements Thai Massage","added":["thai-massage","hot-stone"]}
+{"ts":"2026-04-18T14:34:42.208Z","event":"venue-linked","venue":"Koi Thai Massage","added":["thai-massage","remedial-massage","deep-tissue"]}
+{"ts":"2026-04-18T14:34:42.316Z","event":"venue-linked","venue":"Jackies Sports Massage","added":["remedial-massage","deep-tissue","sports-massage","pregnancy-massage"]}
+{"ts":"2026-04-18T14:34:42.426Z","event":"venue-linked","venue":"Muscle Therapy Australia","added":["remedial-massage"]}
+{"ts":"2026-04-18T14:34:42.551Z","event":"venue-linked","venue":"MBS Remedial Massage","added":["remedial-massage","deep-tissue","sports-massage","pregnancy-massage"]}
+{"ts":"2026-04-18T14:34:42.660Z","event":"venue-linked","venue":"Wayne Massage — Town Hall","added":["chinese-massage"]}
+{"ts":"2026-04-18T14:34:42.769Z","event":"venue-linked","venue":"Wayne Massage — Hunter Connection","added":["chinese-massage","remedial-massage","deep-tissue"]}
+{"ts":"2026-04-18T14:34:42.894Z","event":"venue-linked","venue":"NSW Remedial Massage","added":["remedial-massage","thai-massage","deep-tissue"]}
+{"ts":"2026-04-18T14:34:43.017Z","event":"venue-linked","venue":"Remedial Massage and Dry Needling","added":["remedial-massage","deep-tissue"]}
+{"ts":"2026-04-18T14:34:43.158Z","event":"venue-linked","venue":"Old Shanghai Massage","added":["chinese-massage","remedial-massage","deep-tissue"]}
+{"ts":"2026-04-18T14:34:43.298Z","event":"venue-linked","venue":"Organic Thai Massage Newtown","added":["thai-massage","remedial-massage","deep-tissue","hot-stone"]}
+{"ts":"2026-04-18T14:34:43.406Z","event":"venue-linked","venue":"Secret World Thai Massage","added":["thai-massage","remedial-massage","hot-stone"]}
+{"ts":"2026-04-18T14:34:43.499Z","event":"venue-linked","venue":"Blue Sky Thai Massage Newtown","added":["thai-massage","remedial-massage","deep-tissue"]}
+{"ts":"2026-04-18T14:34:43.608Z","event":"venue-linked","venue":"Nahm Thai Massage","added":["thai-massage","remedial-massage","deep-tissue"]}
+{"ts":"2026-04-18T14:34:43.701Z","event":"venue-linked","venue":"Thai Villa Massage & Spa Newtown","added":["thai-massage","hot-stone","reflexology"]}
+{"ts":"2026-04-18T14:34:43.794Z","event":"venue-linked","venue":"Senses & Co. Thai Massage","added":["thai-massage","remedial-massage","deep-tissue"]}
+{"ts":"2026-04-18T14:34:43.888Z","event":"venue-linked","venue":"Newtown Thai Massage","added":["thai-massage"]}
+{"ts":"2026-04-18T14:34:43.981Z","event":"venue-linked","venue":"Montra Spa","added":["thai-massage","remedial-massage","deep-tissue","hot-stone"]}
+{"ts":"2026-04-18T14:34:44.090Z","event":"venue-linked","venue":"Nim Thai Therapeutic Massage","added":["thai-massage","remedial-massage","deep-tissue"]}
+{"ts":"2026-04-18T14:34:44.199Z","event":"venue-linked","venue":"Chabaa Thai and Remedial Massage","added":["thai-massage","remedial-massage","deep-tissue"]}
+{"ts":"2026-04-18T14:34:44.308Z","event":"venue-linked","venue":"Siam Spa Thai Massage Surry Hills","added":["thai-massage","remedial-massage"]}
+{"ts":"2026-04-18T14:34:44.416Z","event":"venue-linked","venue":"Thai Senses Massage Bondi","added":["thai-massage","remedial-massage","deep-tissue"]}
+{"ts":"2026-04-18T14:34:44.524Z","event":"venue-linked","venue":"BaiBoon Thai Remedial Massage","added":["thai-massage","remedial-massage","deep-tissue"]}
+{"ts":"2026-04-18T14:34:44.633Z","event":"venue-linked","venue":"Element Thai Massage Bondi","added":["thai-massage","remedial-massage","deep-tissue"]}
+{"ts":"2026-04-18T14:34:44.742Z","event":"venue-linked","venue":"HATTA Thai Remedial Massage","added":["thai-massage","deep-tissue","hot-stone"]}
+{"ts":"2026-04-18T14:34:44.851Z","event":"venue-linked","venue":"Varda Spa Bondi","added":["remedial-massage","deep-tissue","swedish-massage"]}
+{"ts":"2026-04-18T14:34:44.945Z","event":"venue-linked","venue":"Amanda's Thai Therapy","added":["thai-massage","remedial-massage","deep-tissue"]}
+{"ts":"2026-04-18T14:34:45.038Z","event":"venue-linked","venue":"Life Tree Massage Parramatta","added":["thai-massage","hot-stone","pregnancy-massage"]}
+{"ts":"2026-04-18T14:34:45.131Z","event":"venue-linked","venue":"Golden Tree Thai Massage Parramatta","added":["thai-massage","remedial-massage","deep-tissue"]}
+{"ts":"2026-04-18T14:34:45.224Z","event":"venue-linked","venue":"Thai Village Massage & Spa Parramatta","added":["thai-massage","pregnancy-massage"]}
+{"ts":"2026-04-18T14:34:45.318Z","event":"venue-linked","venue":"Honey Remedial Thai Massage","added":["thai-massage","remedial-massage","deep-tissue"]}
+{"ts":"2026-04-18T14:34:45.411Z","event":"venue-linked","venue":"SahSin Massage Therapy","added":["remedial-massage","deep-tissue","sports-massage","lymphatic-drainage"]}
+{"ts":"2026-04-18T14:34:45.507Z","event":"venue-linked","venue":"Siamese Thai Massage Manly","added":["thai-massage","remedial-massage"]}
+{"ts":"2026-04-18T14:34:45.613Z","event":"venue-linked","venue":"Manly Remedial & Thai Massage","added":["thai-massage","remedial-massage","deep-tissue"]}
+{"ts":"2026-04-18T14:34:45.707Z","event":"venue-linked","venue":"The RESET Space Manly","added":["remedial-massage","lymphatic-drainage"]}
+{"ts":"2026-04-18T14:34:45.800Z","event":"venue-linked","venue":"Manly Massage Centre","added":["chinese-massage","remedial-massage","deep-tissue"]}
+{"ts":"2026-04-18T14:34:45.909Z","event":"venue-linked","venue":"Chatswood Thai Massage","added":["thai-massage","deep-tissue"]}
+{"ts":"2026-04-18T14:34:46.002Z","event":"venue-linked","venue":"Healing Hands Sydney (Chatswood)","added":["remedial-massage"]}
+{"ts":"2026-04-18T14:34:46.112Z","event":"venue-linked","venue":"Zen Massage & Reflexology Chatswood","added":["chinese-massage","reflexology"]}
+{"ts":"2026-04-18T14:34:46.205Z","event":"venue-linked","venue":"Sunny Remedial Massage Clinic","added":["remedial-massage","deep-tissue"]}
+{"ts":"2026-04-18T14:34:46.314Z","event":"venue-linked","venue":"TCM Sydney","added":["chinese-massage"]}
+{"ts":"2026-04-18T14:34:46.423Z","event":"venue-linked","venue":"Wayne Massage — Haymarket","added":["chinese-massage"]}
+{"ts":"2026-04-18T14:34:46.531Z","event":"venue-linked","venue":"Surry Hills Massage Clinic","added":["remedial-massage","thai-massage","deep-tissue","hot-stone"]}
+{"ts":"2026-04-18T14:34:46.625Z","event":"venue-linked","venue":"SUKSIRI Thai Therapeutic Massage","added":["thai-massage","deep-tissue"]}
+{"ts":"2026-04-18T14:34:46.718Z","event":"venue-linked","venue":"Crown Street Thai Massage","added":["thai-massage"]}
+{"ts":"2026-04-18T14:34:46.811Z","event":"venue-linked","venue":"Palm Traditional Thai Massage","added":["thai-massage","remedial-massage","hot-stone"]}
+{"ts":"2026-04-18T14:34:46.920Z","event":"venue-linked","venue":"Best Thai Massage & Spa Bondi Beach","added":["thai-massage","deep-tissue"]}
+{"ts":"2026-04-18T14:34:47.013Z","event":"venue-linked","venue":"Golden Thai Massage — Westfield Parramatta","added":["thai-massage","deep-tissue"]}
+{"ts":"2026-04-18T14:34:47.106Z","event":"venue-linked","venue":"Tara Thai Massage","added":["thai-massage"]}
+{"ts":"2026-04-18T14:34:47.200Z","event":"venue-linked","venue":"Serenity Massage Studio","added":["chinese-massage","deep-tissue"]}
+{"ts":"2026-04-18T14:34:47.293Z","event":"venue-linked","venue":"Nuad Thai Massage Surry Hills","added":["thai-massage"]}
+{"ts":"2026-04-18T14:34:47.403Z","event":"venue-linked","venue":"Siam Cabana Fine Thai Massage","added":["thai-massage"]}
+{"ts":"2026-04-18T14:34:47.496Z","event":"venue-linked","venue":"Best Thai Massage and Day Spa Newtown","added":["thai-massage","deep-tissue","hot-stone"]}
+{"ts":"2026-04-18T14:34:47.589Z","event":"venue-linked","venue":"Supple Massage Manly","added":["remedial-massage","pregnancy-massage"]}
+{"ts":"2026-04-18T14:34:47.682Z","event":"venue-linked","venue":"Akasha Integrative Health","added":["remedial-massage"]}
+{"ts":"2026-04-18T14:34:47.748Z","event":"venue-linked","venue":"Massage Manly (Liam)","added":["remedial-massage","sports-massage"]}
+{"ts":"2026-04-18T14:34:47.838Z","event":"venue-linked","venue":"Bodyworks Sydney Chatswood","added":["remedial-massage","sports-massage"]}
+{"ts":"2026-04-18T14:34:47.931Z","event":"venue-linked","venue":"Chatswood Remedial Massage","added":["remedial-massage"]}
+{"ts":"2026-04-18T14:34:48.024Z","event":"venue-linked","venue":"Martin Place Thai Massage","added":["remedial-massage","lymphatic-drainage"]}
+{"ts":"2026-04-18T14:34:48.118Z","event":"venue-linked","venue":"Remedial Massage Sydney CBD (Henry)","added":["remedial-massage"]}
+{"ts":"2026-04-18T14:34:48.211Z","event":"venue-linked","venue":"Sydney Chiropractic and Massage","added":["remedial-massage","deep-tissue"]}
+{"ts":"2026-04-18T14:34:48.320Z","event":"venue-linked","venue":"Amanda's Thai Therapy","added":["hot-stone"]}
+{"ts":"2026-04-18T14:34:48.413Z","event":"venue-linked","venue":"Martin Place Thai Massage","added":["deep-tissue"]}
+{"ts":"2026-04-18T14:34:48.522Z","event":"venue-linked","venue":"Thaithae Randwick","added":["thai-massage","remedial-massage"]}
+{"ts":"2026-04-18T14:34:48.616Z","event":"venue-linked","venue":"Home Thai Massage Rozelle","added":["remedial-massage","deep-tissue","sports-massage"]}
+{"ts":"2026-04-18T14:34:48.709Z","event":"venue-linked","venue":"P'Nut Dee Why","added":["thai-massage"]}
+{"ts":"2026-04-18T14:34:48.802Z","event":"venue-linked","venue":"GOLDEN MONI REMEDIAL & THAI MASSAGE","added":["thai-massage"]}
+{"ts":"2026-04-18T14:34:48.896Z","event":"venue-linked","venue":"Li's Chinese Therapy Clinic","added":["chinese-massage"]}
+{"ts":"2026-04-18T14:34:48.973Z","event":"venue-linked","venue":"Campsie Chinese Massage","added":["chinese-massage"]}
+{"ts":"2026-04-18T14:34:49.065Z","event":"venue-linked","venue":"Strathfield Thai Massage","added":["thai-massage"]}
+{"ts":"2026-04-18T14:34:49.159Z","event":"venue-linked","venue":"Glong Thai Massage","added":["thai-massage"]}
+{"ts":"2026-04-18T14:34:49.252Z","event":"venue-linked","venue":"AP Remedial Massage","added":["remedial-massage"]}
+{"ts":"2026-04-18T14:34:49.332Z","event":"venue-linked","venue":"Lane Cove Thai Massage","added":["thai-massage"]}
+{"ts":"2026-04-18T14:34:49.402Z","event":"venue-linked","venue":"Mosman Remedial Therapy","added":["remedial-massage","deep-tissue","pregnancy-massage"]}
+{"ts":"2026-04-18T14:34:49.501Z","event":"venue-linked","venue":"Neutral Bay Massage Studio","added":["thai-massage","remedial-massage"]}
+{"ts":"2026-04-18T14:34:49.595Z","event":"venue-linked","venue":"Balmain Thai & Remedial","added":["thai-massage","remedial-massage","hot-stone"]}
+{"ts":"2026-04-18T14:34:49.688Z","event":"venue-linked","venue":"Norton Remedial Thai Therapy (Love Thai Massage)","added":["chinese-massage"]}
+{"ts":"2026-04-18T14:34:49.781Z","event":"venue-linked","venue":"Glebe Thai Wellness","added":["thai-massage"]}
+{"ts":"2026-04-18T14:34:49.874Z","event":"venue-linked","venue":"Erskineville Thai Massage","added":["thai-massage","remedial-massage","deep-tissue"]}
+{"ts":"2026-04-18T14:34:49.968Z","event":"venue-linked","venue":"Alexandria Sports Massage","added":["remedial-massage","sports-massage"]}
+{"ts":"2026-04-18T14:34:50.061Z","event":"venue-linked","venue":"Mascot Thai Massage","added":["thai-massage"]}
+{"ts":"2026-04-18T14:34:50.155Z","event":"venue-linked","venue":"Hurstville Chinese Massage","added":["chinese-massage"]}
+{"ts":"2026-04-18T14:34:50.251Z","event":"venue-linked","venue":"Miranda Massage & Acupuncture","added":["thai-massage"]}
+{"ts":"2026-04-18T14:34:50.359Z","event":"venue-linked","venue":"Beachside Thai Massage Cronulla","added":["thai-massage"]}
+{"ts":"2026-04-18T14:34:50.451Z","event":"venue-linked","venue":"Penrith Thai Massage","added":["thai-massage"]}
+{"ts":"2026-04-18T14:34:50.544Z","event":"venue-linked","venue":"Kinn Niyom","added":["thai-massage"]}
+{"ts":"2026-04-18T14:34:50.638Z","event":"venue-linked","venue":"Blacktown Chinese Remedial","added":["chinese-massage"]}
+{"ts":"2026-04-18T14:34:50.715Z","event":"venue-linked","venue":"Hornsby Thai Massage","added":["thai-massage"]}
+{"ts":"2026-04-18T14:34:50.808Z","event":"venue-linked","venue":"Red Maple Natural Therapy & Massage Macquarie Centre","added":["remedial-massage"]}
+{"ts":"2026-04-18T14:34:50.902Z","event":"venue-linked","venue":"Randwick Thai Massage","added":["chinese-massage"]}
+{"ts":"2026-04-18T14:34:50.995Z","event":"venue-linked","venue":"Maroubra Thai Massage","added":["thai-massage"]}
+{"ts":"2026-04-18T14:34:51.089Z","event":"venue-linked","venue":"Kingsford Remedial Thai Massage","added":["chinese-massage"]}
+{"ts":"2026-04-18T14:34:51.198Z","event":"venue-linked","venue":"Sabaidee Remedial & Wellbeing","added":["thai-massage"]}
+{"ts":"2026-04-18T14:34:51.322Z","event":"venue-linked","venue":"Siam Soul Thai Massage (Hardware Lane)","added":["thai-massage","deep-tissue","hot-stone"]}
+{"ts":"2026-04-18T14:34:51.431Z","event":"venue-linked","venue":"Acacia Thai Massage","added":["thai-massage","deep-tissue","hot-stone"]}
+{"ts":"2026-04-18T14:34:51.524Z","event":"venue-linked","venue":"Anda Thai Massage & Remedial","added":["thai-massage","deep-tissue","hot-stone"]}
+{"ts":"2026-04-18T14:34:51.618Z","event":"venue-linked","venue":"Elegant Thai Massage (Exhibition St)","added":["thai-massage","remedial-massage","deep-tissue"]}
+{"ts":"2026-04-18T14:34:51.727Z","event":"venue-linked","venue":"Cozy Thai Massage (Southern Cross)","added":["thai-massage","deep-tissue"]}
+{"ts":"2026-04-18T14:34:51.820Z","event":"venue-linked","venue":"Chanan Thai Massage","added":["thai-massage","remedial-massage","deep-tissue"]}
+{"ts":"2026-04-18T14:34:51.913Z","event":"venue-linked","venue":"Thanwa Thai Massage","added":["thai-massage","deep-tissue"]}
+{"ts":"2026-04-18T14:34:52.006Z","event":"venue-linked","venue":"Balance Thai Massage","added":["thai-massage","deep-tissue"]}
+{"ts":"2026-04-18T14:34:52.099Z","event":"venue-linked","venue":"Siam Botanical Thai Massage","added":["thai-massage"]}
+{"ts":"2026-04-18T14:34:52.192Z","event":"venue-linked","venue":"Elegant Hair Spa Thai Massage (Elizabeth St)","added":["thai-massage"]}
+{"ts":"2026-04-18T14:34:52.285Z","event":"venue-linked","venue":"Sensu Spa","added":["remedial-massage","deep-tissue","hot-stone"]}
+{"ts":"2026-04-18T14:34:52.378Z","event":"venue-linked","venue":"WM Massage Emporium","added":["chinese-massage","remedial-massage"]}
+{"ts":"2026-04-18T14:34:52.488Z","event":"venue-linked","venue":"Melbourne Combined Natural Therapies","added":["remedial-massage","deep-tissue"]}
+{"ts":"2026-04-18T14:34:52.581Z","event":"venue-linked","venue":"Remedial Relief","added":["remedial-massage","deep-tissue"]}
+{"ts":"2026-04-18T14:34:52.690Z","event":"venue-linked","venue":"Yu Cao Tang Acupuncture & Remedial","added":["chinese-massage","remedial-massage"]}
+{"ts":"2026-04-18T14:34:52.783Z","event":"venue-linked","venue":"Shen's Chinese Medicine Centre","added":["chinese-massage"]}
+{"ts":"2026-04-18T14:34:52.876Z","event":"venue-linked","venue":"Aroma Thai Massage & Skin Care (Fitzroy)","added":["thai-massage","deep-tissue"]}
+{"ts":"2026-04-18T14:34:52.985Z","event":"venue-linked","venue":"Thai Take Care (Collingwood)","added":["thai-massage","remedial-massage","deep-tissue"]}
+{"ts":"2026-04-18T14:34:53.078Z","event":"venue-linked","venue":"Vigorous Thai Therapy (Fitzroy)","added":["thai-massage","deep-tissue"]}
+{"ts":"2026-04-18T14:34:53.172Z","event":"venue-linked","venue":"Thai Day Spa (Fitzroy)","added":["thai-massage"]}
+{"ts":"2026-04-18T14:34:53.265Z","event":"venue-linked","venue":"Thai Thai Panisata Massage (St Kilda)","added":["thai-massage","remedial-massage","deep-tissue","hot-stone"]}
+{"ts":"2026-04-18T14:34:53.359Z","event":"venue-linked","venue":"The Healing Lounge (St Kilda)","added":["thai-massage","remedial-massage"]}
+{"ts":"2026-04-18T14:34:53.452Z","event":"venue-linked","venue":"OliveThai Massage St Kilda","added":["thai-massage","deep-tissue"]}
+{"ts":"2026-04-18T14:34:53.544Z","event":"venue-linked","venue":"LEELAWADEE Thai Massage & Skin Care","added":["thai-massage","hot-stone"]}
+{"ts":"2026-04-18T14:34:53.638Z","event":"venue-linked","venue":"Stable Massage St Kilda","added":["remedial-massage","deep-tissue","pregnancy-massage"]}
+{"ts":"2026-04-18T14:34:53.731Z","event":"venue-linked","venue":"Stable Massage Melbourne CBD (branch)","added":["remedial-massage","deep-tissue","pregnancy-massage"]}
+{"ts":"2026-04-18T14:34:53.824Z","event":"venue-linked","venue":"Scent of Samsara Thai Massage (St Kilda)","added":["thai-massage","deep-tissue"]}
+{"ts":"2026-04-18T14:34:53.902Z","event":"venue-linked","venue":"Arokaya St Kilda Thai Massage","added":["thai-massage"]}
+{"ts":"2026-04-18T14:34:53.996Z","event":"venue-linked","venue":"Daydream Thai Massage & Spa (South Yarra)","added":["thai-massage","hot-stone"]}
+{"ts":"2026-04-18T14:34:54.089Z","event":"venue-linked","venue":"Daydream Thai Massage & Spa (3rd branch emerging)","added":["thai-massage","deep-tissue"]}
+{"ts":"2026-04-18T14:34:54.182Z","event":"venue-linked","venue":"Pailin Thai Wellness (South Yarra)","added":["thai-massage","hot-stone"]}
+{"ts":"2026-04-18T14:34:54.261Z","event":"venue-linked","venue":"Pukkai Thai Massage (South Yarra)","added":["thai-massage","remedial-massage","deep-tissue"]}
+{"ts":"2026-04-18T14:34:54.353Z","event":"venue-linked","venue":"Uni Massage Day Spa (South Yarra)","added":["thai-massage","deep-tissue","reflexology"]}
+{"ts":"2026-04-18T14:34:54.433Z","event":"venue-linked","venue":"Calmist Remedial Massage (South Yarra)","added":["thai-massage","deep-tissue"]}
+{"ts":"2026-04-18T14:34:54.510Z","event":"venue-linked","venue":"True Thai Massage (Prahran)","added":["thai-massage","deep-tissue"]}
+{"ts":"2026-04-18T14:34:54.618Z","event":"venue-linked","venue":"Melbourne Muscular Therapies (Education)","added":["remedial-massage"]}
+{"ts":"2026-04-18T14:34:54.711Z","event":"venue-linked","venue":"Choojai Thai Wellness Studio (Richmond)","added":["thai-massage","deep-tissue","hot-stone"]}
+{"ts":"2026-04-18T14:34:54.788Z","event":"venue-linked","venue":"88 Thai Massage Studio (Richmond)","added":["thai-massage","deep-tissue"]}
+{"ts":"2026-04-18T14:34:54.882Z","event":"venue-linked","venue":"Touch Point Massage Richmond","added":["remedial-massage","hot-stone"]}
+{"ts":"2026-04-18T14:34:54.975Z","event":"venue-linked","venue":"Near By Massage Richmond","added":["thai-massage","deep-tissue"]}
+{"ts":"2026-04-18T14:34:55.068Z","event":"venue-linked","venue":"Nina Thai Massage (Richmond)","added":["thai-massage","remedial-massage","deep-tissue"]}
+{"ts":"2026-04-18T14:34:55.146Z","event":"venue-linked","venue":"Amari Thai Massage (Richmond)","added":["thai-massage","remedial-massage"]}
+{"ts":"2026-04-18T14:34:55.240Z","event":"venue-linked","venue":"Recalibration Sports Massage (Richmond)","added":["remedial-massage","sports-massage"]}
+{"ts":"2026-04-18T14:34:55.333Z","event":"venue-linked","venue":"@Sabaya Thai Massage (Abbotsford)","added":["thai-massage","deep-tissue"]}
+{"ts":"2026-04-18T14:34:55.426Z","event":"venue-linked","venue":"Shen Chinese Massage & Acupuncture (South Melb)","added":["chinese-massage"]}
+{"ts":"2026-04-18T14:34:55.504Z","event":"venue-linked","venue":"Maple Chinese Massage (South Melbourne)","added":["chinese-massage"]}
+{"ts":"2026-04-18T14:34:55.598Z","event":"venue-linked","venue":"Kelly's Massage (South Melbourne Market)","added":["remedial-massage","sports-massage"]}
+{"ts":"2026-04-18T14:34:55.675Z","event":"venue-linked","venue":"The Alignment Studio Physiotherapy (Melbourne)","added":["remedial-massage"]}
+{"ts":"2026-04-18T14:34:55.769Z","event":"venue-linked","venue":"Northcote Thai Massage","added":["thai-massage","remedial-massage","deep-tissue"]}
+{"ts":"2026-04-18T14:34:55.862Z","event":"venue-linked","venue":"Matra Thai Massage","added":["thai-massage"]}
+{"ts":"2026-04-18T14:34:55.956Z","event":"venue-linked","venue":"Carlton Thai Massage","added":["thai-massage"]}
+{"ts":"2026-04-18T14:34:56.065Z","event":"venue-linked","venue":"Rebecca McPhail soft tissue therapy","added":["remedial-massage","sports-massage"]}
+{"ts":"2026-04-18T14:34:56.173Z","event":"venue-linked","venue":"IMUSEN Therapy","added":["chinese-massage","remedial-massage"]}
+{"ts":"2026-04-18T14:34:56.282Z","event":"venue-linked","venue":"Camberwell Thai Massage","added":["thai-massage","remedial-massage"]}
+{"ts":"2026-04-18T14:34:56.375Z","event":"venue-linked","venue":"Glen Waverley Thai Massage","added":["thai-massage"]}
+{"ts":"2026-04-18T14:34:56.484Z","event":"venue-linked","venue":"Box Hill Chinese Massage","added":["chinese-massage"]}
+{"ts":"2026-04-18T14:34:56.578Z","event":"venue-linked","venue":"Doncaster Remedial Massage","added":["remedial-massage"]}
+{"ts":"2026-04-18T14:34:56.672Z","event":"venue-linked","venue":"Moonee Ponds Thai Massage","added":["thai-massage"]}
+{"ts":"2026-04-18T14:34:56.764Z","event":"venue-linked","venue":"ESSENDON THAI MASSAGE AND WELLNESS","added":["thai-massage"]}
+{"ts":"2026-04-18T14:34:56.842Z","event":"venue-linked","venue":"Footscray Chinese Massage","added":["chinese-massage"]}
+{"ts":"2026-04-18T14:34:56.905Z","event":"venue-linked","venue":"Thai Hand From Heaven","added":["thai-massage"]}
+{"ts":"2026-04-18T14:34:56.998Z","event":"venue-linked","venue":"Williamstown Remedial","added":["remedial-massage"]}
+{"ts":"2026-04-18T14:34:57.064Z","event":"venue-linked","venue":"VIC China Acupuncture & Traditional Chinese Medical Centre","added":["chinese-massage"]}
+{"ts":"2026-04-18T14:34:57.153Z","event":"venue-linked","venue":"Springvale Thai Massage","added":["thai-massage"]}
+{"ts":"2026-04-18T14:34:57.247Z","event":"venue-linked","venue":"Noble Park Acupuncture Centre","added":["chinese-massage"]}
+{"ts":"2026-04-18T14:34:57.340Z","event":"venue-linked","venue":"Wild Jasmine Thai Massage","added":["thai-massage"]}
+{"ts":"2026-04-18T14:34:57.434Z","event":"venue-linked","venue":"Ringwood Remedial Massage","added":["remedial-massage"]}
+{"ts":"2026-04-18T14:34:57.528Z","event":"venue-linked","venue":"Heidelberg Chinese Massage","added":["chinese-massage"]}
+{"ts":"2026-04-18T14:34:57.621Z","event":"venue-linked","venue":"Let's Relax Thai","added":["thai-massage"]}
+{"ts":"2026-04-18T14:34:57.699Z","event":"venue-linked","venue":"Eden Thai Massage Clinic","added":["thai-massage"]}
+{"ts":"2026-04-18T14:34:57.777Z","event":"venue-linked","venue":"Massage With a Touch of Class","added":["remedial-massage"]}
+{"ts":"2026-04-18T14:34:57.854Z","event":"venue-linked","venue":"Sabai Massage and Cupping","added":["thai-massage"]}
+{"ts":"2026-04-18T14:34:57.932Z","event":"venue-linked","venue":"Thai Orchid Massage","added":["thai-massage","remedial-massage"]}
+{"ts":"2026-04-18T14:34:58.010Z","event":"venue-linked","venue":"Windsor Thai Massage","added":["thai-massage","deep-tissue"]}
+{"ts":"2026-04-18T14:34:58.103Z","event":"venue-linked","venue":"Armadale Thai & Remedial","added":["thai-massage","remedial-massage"]}
+{"ts":"2026-04-18T14:34:58.197Z","event":"venue-linked","venue":"Green Element Wellness","added":["chinese-massage","remedial-massage"]}
+{"ts":"2026-04-18T14:34:58.290Z","event":"venue-linked","venue":"Kinnara Thai Massage Therapy","added":["thai-massage","remedial-massage"]}
+{"ts":"2026-04-18T14:34:58.367Z","event":"venue-linked","venue":"Toorak Thai Wellness","added":["thai-massage"]}
+{"ts":"2026-04-18T14:34:58.461Z","event":"venue-linked","venue":"South Yarra Remedial Clinic","added":["remedial-massage","deep-tissue","pregnancy-massage"]}
+{"ts":"2026-04-18T14:34:58.538Z","event":"venue-linked","venue":"Kew Thai Massage","added":["thai-massage"]}
+{"ts":"2026-04-18T14:34:58.616Z","event":"venue-linked","venue":"Always Healthy and Happy","added":["chinese-massage"]}
+{"ts":"2026-04-18T14:34:58.709Z","event":"venue-linked","venue":"Trinity Thai Massage","added":["thai-massage"]}
+{"ts":"2026-04-18T14:34:58.787Z","event":"venue-linked","venue":"La-Moon Thai Massage","added":["thai-massage"]}
+{"ts":"2026-04-18T14:34:58.865Z","event":"venue-linked","venue":"Carnegie Chinese Massage","added":["chinese-massage"]}
+{"ts":"2026-04-18T14:34:58.944Z","event":"venue-linked","venue":"WM Massage","added":["thai-massage"]}
+{"ts":"2026-04-18T14:34:59.022Z","event":"venue-linked","venue":"Serenity Thai Massage","added":["thai-massage"]}
+{"ts":"2026-04-18T14:34:59.115Z","event":"venue-linked","venue":"Frankston Thai Massage Sauna & Spa","added":["thai-massage"]}
+{"ts":"2026-04-18T14:34:59.209Z","event":"venue-linked","venue":"Werribee Thai Massage","added":["thai-massage"]}
+{"ts":"2026-04-18T14:34:59.302Z","event":"venue-linked","venue":"In Joy Life Thai Massage & Spa","added":["thai-massage"]}
+{"ts":"2026-04-18T14:34:59.396Z","event":"venue-linked","venue":"Elegant Relaxation Massage Craigieburn - Relax Massage, 按摩","added":["chinese-massage"]}
+{"ts":"2026-04-18T14:34:59.489Z","event":"venue-linked","venue":"Epping Thai Massage","added":["thai-massage"]}
+{"ts":"2026-04-18T14:34:59.582Z","event":"venue-linked","venue":"Whittlesea Health & Wellness","added":["remedial-massage"]}
+{"ts":"2026-04-18T14:34:59.659Z","event":"venue-linked","venue":"Berwick Thai Massage","added":["thai-massage"]}
+{"ts":"2026-04-18T14:34:59.753Z","event":"venue-linked","venue":"Pakenham Thai massage","added":["thai-massage"]}
+{"ts":"2026-04-18T14:34:59.847Z","event":"venue-linked","venue":"Luxury Thai Massage","added":["thai-massage"]}

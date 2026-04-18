@@ -1,0 +1,91 @@
+{
+  "kind": "collectionType",
+  "collectionName": "reviews",
+  "info": {
+    "singularName": "review",
+    "pluralName": "reviews",
+    "displayName": "Review",
+    "description": "Consumer reviews — moderated via status enum (pending/approved/rejected)"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true,
+      "maxLength": 100
+    },
+    "content": {
+      "type": "text",
+      "required": true,
+      "minLength": 20,
+      "maxLength": 2000
+    },
+    "rating": {
+      "type": "integer",
+      "required": true,
+      "min": 1,
+      "max": 5
+    },
+    "authorName": {
+      "type": "string",
+      "required": true,
+      "maxLength": 50
+    },
+    "authorEmail": {
+      "type": "email",
+      "private": true
+    },
+    "author": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "plugin::users-permissions.user"
+    },
+    "venue": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::venue.venue",
+      "inversedBy": "reviews",
+      "required": true
+    },
+    "therapist": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::therapist.therapist"
+    },
+    "serviceType": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::service-type.service-type"
+    },
+    "visitDate": {
+      "type": "date"
+    },
+    "pricePaidAud": {
+      "type": "integer"
+    },
+    "status": {
+      "type": "enumeration",
+      "enum": ["pending", "approved", "rejected"],
+      "required": true,
+      "default": "pending"
+    },
+    "rejectionReason": {
+      "type": "string"
+    },
+    "helpful": {
+      "type": "integer",
+      "default": 0
+    },
+    "unhelpful": {
+      "type": "integer",
+      "default": 0
+    },
+    "verified": {
+      "type": "boolean",
+      "default": false
+    }
+  }
+}

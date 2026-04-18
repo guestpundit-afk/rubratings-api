@@ -1,0 +1,25 @@
+{
+  "collectionName": "components_shared_pricings",
+  "info": {
+    "displayName": "Pricing",
+    "description": "One service/duration/price row — repeated per venue (e.g. 60min Thai, Couples 90min)"
+  },
+  "options": {},
+  "attributes": {
+    "serviceLabel": {
+      "type": "string",
+      "required": true,
+      "maxLength": 120
+    },
+    "durationMin": {
+      "type": "integer"
+    },
+    "priceAud": {
+      "type": "integer",
+      "required": true
+    },
+    "notes": {
+      "type": "string"
+    }
+  }
+}

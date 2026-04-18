@@ -1,0 +1,34 @@
+{
+  "collectionName": "components_shared_hours",
+  "info": {
+    "displayName": "Hours",
+    "description": "Weekly opening hours — each day is a string like \"9:00-20:00\" or \"closed\""
+  },
+  "options": {},
+  "attributes": {
+    "monday": {
+      "type": "string"
+    },
+    "tuesday": {
+      "type": "string"
+    },
+    "wednesday": {
+      "type": "string"
+    },
+    "thursday": {
+      "type": "string"
+    },
+    "friday": {
+      "type": "string"
+    },
+    "saturday": {
+      "type": "string"
+    },
+    "sunday": {
+      "type": "string"
+    },
+    "notes": {
+      "type": "string"
+    }
+  }
+}

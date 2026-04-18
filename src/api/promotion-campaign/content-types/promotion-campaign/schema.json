@@ -1,0 +1,79 @@
+{
+  "kind": "collectionType",
+  "collectionName": "promotion_campaigns",
+  "info": {
+    "singularName": "promotion-campaign",
+    "pluralName": "promotion-campaigns",
+    "displayName": "Promotion Campaign",
+    "description": "Seasonal campaigns, gift guides, email sponsorship, display ads"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "name": {
+      "type": "string",
+      "required": true
+    },
+    "type": {
+      "type": "enumeration",
+      "enum": [
+        "seasonal",
+        "gift-guide",
+        "featured-venue",
+        "email-sponsorship",
+        "display-ad"
+      ],
+      "required": true
+    },
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "description": {
+      "type": "richtext"
+    },
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": ["images"]
+    },
+    "startDate": {
+      "type": "datetime",
+      "required": true
+    },
+    "endDate": {
+      "type": "datetime",
+      "required": true
+    },
+    "featuredVenues": {
+      "type": "relation",
+      "relation": "manyToMany",
+      "target": "api::venue.venue"
+    },
+    "impressions": {
+      "type": "integer",
+      "default": 0
+    },
+    "clicks": {
+      "type": "integer",
+      "default": 0
+    },
+    "conversions": {
+      "type": "integer",
+      "default": 0
+    },
+    "cost": {
+      "type": "decimal"
+    },
+    "revenue": {
+      "type": "decimal"
+    },
+    "status": {
+      "type": "enumeration",
+      "enum": ["draft", "active", "completed"],
+      "default": "draft"
+    }
+  }
+}

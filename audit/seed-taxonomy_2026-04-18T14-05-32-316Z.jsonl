@@ -1,0 +1,98 @@
+{"ts":"2026-04-18T14:05:38.774Z","event":"dry-city-create","name":"Sydney","slug":"sydney","meta":{"state":"NSW","timezone":"Australia/Sydney","centroidLat":-33.8688,"centroidLng":151.2093}}
+{"ts":"2026-04-18T14:05:38.778Z","event":"dry-city-create","name":"Melbourne","slug":"melbourne","meta":{"state":"VIC","timezone":"Australia/Melbourne","centroidLat":-37.8136,"centroidLng":144.9631}}
+{"ts":"2026-04-18T14:05:38.786Z","event":"dry-suburb-create","slug":"sydney-sydney-cbd","name":"Sydney CBD","city":"Sydney"}
+{"ts":"2026-04-18T14:05:38.790Z","event":"dry-suburb-create","slug":"sydney-haymarket","name":"Haymarket","city":"Sydney"}
+{"ts":"2026-04-18T14:05:38.794Z","event":"dry-suburb-create","slug":"sydney-paddington","name":"Paddington","city":"Sydney"}
+{"ts":"2026-04-18T14:05:38.798Z","event":"dry-suburb-create","slug":"sydney-newtown","name":"Newtown","city":"Sydney"}
+{"ts":"2026-04-18T14:05:38.802Z","event":"dry-suburb-create","slug":"sydney-surry-hills","name":"Surry Hills","city":"Sydney"}
+{"ts":"2026-04-18T14:05:38.807Z","event":"dry-suburb-create","slug":"sydney-bondi","name":"Bondi","city":"Sydney"}
+{"ts":"2026-04-18T14:05:38.811Z","event":"dry-suburb-create","slug":"sydney-parramatta","name":"Parramatta","city":"Sydney"}
+{"ts":"2026-04-18T14:05:38.815Z","event":"dry-suburb-create","slug":"sydney-manly","name":"Manly","city":"Sydney"}
+{"ts":"2026-04-18T14:05:38.820Z","event":"dry-suburb-create","slug":"sydney-chatswood","name":"Chatswood","city":"Sydney"}
+{"ts":"2026-04-18T14:05:38.823Z","event":"dry-suburb-create","slug":"sydney-redfern","name":"Redfern","city":"Sydney"}
+{"ts":"2026-04-18T14:05:38.826Z","event":"dry-suburb-create","slug":"sydney-bondi-beach","name":"Bondi Beach","city":"Sydney"}
+{"ts":"2026-04-18T14:05:38.830Z","event":"dry-suburb-create","slug":"sydney-randwick","name":"Randwick","city":"Sydney"}
+{"ts":"2026-04-18T14:05:38.833Z","event":"dry-suburb-create","slug":"sydney-rozelle","name":"Rozelle","city":"Sydney"}
+{"ts":"2026-04-18T14:05:38.836Z","event":"dry-suburb-create","slug":"sydney-dee-why","name":"Dee Why","city":"Sydney"}
+{"ts":"2026-04-18T14:05:38.839Z","event":"dry-suburb-create","slug":"sydney-liverpool","name":"Liverpool","city":"Sydney"}
+{"ts":"2026-04-18T14:05:38.842Z","event":"dry-suburb-create","slug":"sydney-burwood","name":"Burwood","city":"Sydney"}
+{"ts":"2026-04-18T14:05:38.845Z","event":"dry-suburb-create","slug":"sydney-campsie","name":"Campsie","city":"Sydney"}
+{"ts":"2026-04-18T14:05:38.848Z","event":"dry-suburb-create","slug":"sydney-strathfield","name":"Strathfield","city":"Sydney"}
+{"ts":"2026-04-18T14:05:38.851Z","event":"dry-suburb-create","slug":"sydney-ryde","name":"Ryde","city":"Sydney"}
+{"ts":"2026-04-18T14:05:38.856Z","event":"dry-suburb-create","slug":"sydney-epping","name":"Epping","city":"Sydney"}
+{"ts":"2026-04-18T14:05:38.859Z","event":"dry-suburb-create","slug":"sydney-lane-cove","name":"Lane Cove","city":"Sydney"}
+{"ts":"2026-04-18T14:05:38.862Z","event":"dry-suburb-create","slug":"sydney-mosman","name":"Mosman","city":"Sydney"}
+{"ts":"2026-04-18T14:05:38.865Z","event":"dry-suburb-create","slug":"sydney-neutral-bay","name":"Neutral Bay","city":"Sydney"}
+{"ts":"2026-04-18T14:05:38.868Z","event":"dry-suburb-create","slug":"sydney-balmain","name":"Balmain","city":"Sydney"}
+{"ts":"2026-04-18T14:05:38.871Z","event":"dry-suburb-create","slug":"sydney-leichhardt","name":"Leichhardt","city":"Sydney"}
+{"ts":"2026-04-18T14:05:38.873Z","event":"dry-suburb-create","slug":"sydney-glebe","name":"Glebe","city":"Sydney"}
+{"ts":"2026-04-18T14:05:38.876Z","event":"dry-suburb-create","slug":"sydney-erskineville","name":"Erskineville","city":"Sydney"}
+{"ts":"2026-04-18T14:05:38.879Z","event":"dry-suburb-create","slug":"sydney-alexandria","name":"Alexandria","city":"Sydney"}
+{"ts":"2026-04-18T14:05:38.882Z","event":"dry-suburb-create","slug":"sydney-mascot","name":"Mascot","city":"Sydney"}
+{"ts":"2026-04-18T14:05:38.885Z","event":"dry-suburb-create","slug":"sydney-hurstville","name":"Hurstville","city":"Sydney"}
+{"ts":"2026-04-18T14:05:38.888Z","event":"dry-suburb-create","slug":"sydney-miranda","name":"Miranda","city":"Sydney"}
+{"ts":"2026-04-18T14:05:38.890Z","event":"dry-suburb-create","slug":"sydney-cronulla","name":"Cronulla","city":"Sydney"}
+{"ts":"2026-04-18T14:05:38.892Z","event":"dry-suburb-create","slug":"sydney-penrith","name":"Penrith","city":"Sydney"}
+{"ts":"2026-04-18T14:05:38.894Z","event":"dry-suburb-create","slug":"sydney-castle-hill","name":"Castle Hill","city":"Sydney"}
+{"ts":"2026-04-18T14:05:38.897Z","event":"dry-suburb-create","slug":"sydney-blacktown","name":"Blacktown","city":"Sydney"}
+{"ts":"2026-04-18T14:05:38.900Z","event":"dry-suburb-create","slug":"sydney-hornsby","name":"Hornsby","city":"Sydney"}
+{"ts":"2026-04-18T14:05:38.902Z","event":"dry-suburb-create","slug":"sydney-macquarie-park","name":"Macquarie Park","city":"Sydney"}
+{"ts":"2026-04-18T14:05:38.905Z","event":"dry-suburb-create","slug":"sydney-maroubra","name":"Maroubra","city":"Sydney"}
+{"ts":"2026-04-18T14:05:38.908Z","event":"dry-suburb-create","slug":"sydney-kingsford","name":"Kingsford","city":"Sydney"}
+{"ts":"2026-04-18T14:05:38.912Z","event":"dry-suburb-create","slug":"sydney-coogee","name":"Coogee","city":"Sydney"}
+{"ts":"2026-04-18T14:05:38.915Z","event":"dry-suburb-create","slug":"melbourne-melbourne-cbd","name":"Melbourne CBD","city":"Melbourne"}
+{"ts":"2026-04-18T14:05:38.918Z","event":"dry-suburb-create","slug":"melbourne-fitzroy","name":"Fitzroy","city":"Melbourne"}
+{"ts":"2026-04-18T14:05:38.921Z","event":"dry-suburb-create","slug":"melbourne-collingwood","name":"Collingwood","city":"Melbourne"}
+{"ts":"2026-04-18T14:05:38.923Z","event":"dry-suburb-create","slug":"melbourne-st-kilda","name":"St Kilda","city":"Melbourne"}
+{"ts":"2026-04-18T14:05:38.925Z","event":"dry-suburb-create","slug":"melbourne-south-yarra-st-kilda-rd","name":"South Yarra / St Kilda Rd","city":"Melbourne"}
+{"ts":"2026-04-18T14:05:38.928Z","event":"dry-suburb-create","slug":"melbourne-south-yarra","name":"South Yarra","city":"Melbourne"}
+{"ts":"2026-04-18T14:05:38.931Z","event":"dry-suburb-create","slug":"melbourne-south-melbourne","name":"South Melbourne","city":"Melbourne"}
+{"ts":"2026-04-18T14:05:38.933Z","event":"dry-suburb-create","slug":"melbourne-prahran","name":"Prahran","city":"Melbourne"}
+{"ts":"2026-04-18T14:05:38.935Z","event":"dry-suburb-create","slug":"melbourne-richmond","name":"Richmond","city":"Melbourne"}
+{"ts":"2026-04-18T14:05:38.937Z","event":"dry-suburb-create","slug":"melbourne-abbotsford","name":"Abbotsford","city":"Melbourne"}
+{"ts":"2026-04-18T14:05:38.940Z","event":"dry-suburb-create","slug":"melbourne-northcote","name":"Northcote","city":"Melbourne"}
+{"ts":"2026-04-18T14:05:38.942Z","event":"dry-suburb-create","slug":"melbourne-brunswick","name":"Brunswick","city":"Melbourne"}
+{"ts":"2026-04-18T14:05:38.945Z","event":"dry-suburb-create","slug":"melbourne-carlton","name":"Carlton","city":"Melbourne"}
+{"ts":"2026-04-18T14:05:38.948Z","event":"dry-suburb-create","slug":"melbourne-east-melbourne","name":"East Melbourne","city":"Melbourne"}
+{"ts":"2026-04-18T14:05:38.950Z","event":"dry-suburb-create","slug":"melbourne-hawthorn","name":"Hawthorn","city":"Melbourne"}
+{"ts":"2026-04-18T14:05:38.952Z","event":"dry-suburb-create","slug":"melbourne-camberwell","name":"Camberwell","city":"Melbourne"}
+{"ts":"2026-04-18T14:05:38.954Z","event":"dry-suburb-create","slug":"melbourne-glen-waverley","name":"Glen Waverley","city":"Melbourne"}
+{"ts":"2026-04-18T14:05:38.956Z","event":"dry-suburb-create","slug":"melbourne-box-hill","name":"Box Hill","city":"Melbourne"}
+{"ts":"2026-04-18T14:05:38.958Z","event":"dry-suburb-create","slug":"melbourne-doncaster","name":"Doncaster","city":"Melbourne"}
+{"ts":"2026-04-18T14:05:38.960Z","event":"dry-suburb-create","slug":"melbourne-moonee-ponds","name":"Moonee Ponds","city":"Melbourne"}
+{"ts":"2026-04-18T14:05:38.964Z","event":"dry-suburb-create","slug":"melbourne-essendon","name":"Essendon","city":"Melbourne"}
+{"ts":"2026-04-18T14:05:38.966Z","event":"dry-suburb-create","slug":"melbourne-footscray","name":"Footscray","city":"Melbourne"}
+{"ts":"2026-04-18T14:05:38.968Z","event":"dry-suburb-create","slug":"melbourne-sunshine","name":"Sunshine","city":"Melbourne"}
+{"ts":"2026-04-18T14:05:38.970Z","event":"dry-suburb-create","slug":"melbourne-williamstown","name":"Williamstown","city":"Melbourne"}
+{"ts":"2026-04-18T14:05:38.973Z","event":"dry-suburb-create","slug":"melbourne-dandenong","name":"Dandenong","city":"Melbourne"}
+{"ts":"2026-04-18T14:05:38.975Z","event":"dry-suburb-create","slug":"melbourne-springvale","name":"Springvale","city":"Melbourne"}
+{"ts":"2026-04-18T14:05:38.978Z","event":"dry-suburb-create","slug":"melbourne-noble-park","name":"Noble Park","city":"Melbourne"}
+{"ts":"2026-04-18T14:05:38.981Z","event":"dry-suburb-create","slug":"melbourne-bayswater","name":"Bayswater","city":"Melbourne"}
+{"ts":"2026-04-18T14:05:38.983Z","event":"dry-suburb-create","slug":"melbourne-ringwood","name":"Ringwood","city":"Melbourne"}
+{"ts":"2026-04-18T14:05:38.986Z","event":"dry-suburb-create","slug":"melbourne-heidelberg","name":"Heidelberg","city":"Melbourne"}
+{"ts":"2026-04-18T14:05:38.988Z","event":"dry-suburb-create","slug":"melbourne-preston","name":"Preston","city":"Melbourne"}
+{"ts":"2026-04-18T14:05:38.991Z","event":"dry-suburb-create","slug":"melbourne-reservoir","name":"Reservoir","city":"Melbourne"}
+{"ts":"2026-04-18T14:05:38.994Z","event":"dry-suburb-create","slug":"melbourne-thomastown","name":"Thomastown","city":"Melbourne"}
+{"ts":"2026-04-18T14:05:38.996Z","event":"dry-suburb-create","slug":"melbourne-coburg","name":"Coburg","city":"Melbourne"}
+{"ts":"2026-04-18T14:05:38.999Z","event":"dry-suburb-create","slug":"melbourne-elwood","name":"Elwood","city":"Melbourne"}
+{"ts":"2026-04-18T14:05:39.001Z","event":"dry-suburb-create","slug":"melbourne-windsor","name":"Windsor","city":"Melbourne"}
+{"ts":"2026-04-18T14:05:39.004Z","event":"dry-suburb-create","slug":"melbourne-armadale","name":"Armadale","city":"Melbourne"}
+{"ts":"2026-04-18T14:05:39.006Z","event":"dry-suburb-create","slug":"melbourne-malvern","name":"Malvern","city":"Melbourne"}
+{"ts":"2026-04-18T14:05:39.009Z","event":"dry-suburb-create","slug":"melbourne-glen-iris","name":"Glen Iris","city":"Melbourne"}
+{"ts":"2026-04-18T14:05:39.011Z","event":"dry-suburb-create","slug":"melbourne-toorak","name":"Toorak","city":"Melbourne"}
+{"ts":"2026-04-18T14:05:39.013Z","event":"dry-suburb-create","slug":"melbourne-kew","name":"Kew","city":"Melbourne"}
+{"ts":"2026-04-18T14:05:39.016Z","event":"dry-suburb-create","slug":"melbourne-balwyn","name":"Balwyn","city":"Melbourne"}
+{"ts":"2026-04-18T14:05:39.019Z","event":"dry-suburb-create","slug":"melbourne-templestowe","name":"Templestowe","city":"Melbourne"}
+{"ts":"2026-04-18T14:05:39.021Z","event":"dry-suburb-create","slug":"melbourne-caulfield","name":"Caulfield","city":"Melbourne"}
+{"ts":"2026-04-18T14:05:39.023Z","event":"dry-suburb-create","slug":"melbourne-carnegie","name":"Carnegie","city":"Melbourne"}
+{"ts":"2026-04-18T14:05:39.026Z","event":"dry-suburb-create","slug":"melbourne-oakleigh","name":"Oakleigh","city":"Melbourne"}
+{"ts":"2026-04-18T14:05:39.028Z","event":"dry-suburb-create","slug":"melbourne-seaford","name":"Seaford","city":"Melbourne"}
+{"ts":"2026-04-18T14:05:39.031Z","event":"dry-suburb-create","slug":"melbourne-frankston","name":"Frankston","city":"Melbourne"}
+{"ts":"2026-04-18T14:05:39.034Z","event":"dry-suburb-create","slug":"melbourne-werribee","name":"Werribee","city":"Melbourne"}
+{"ts":"2026-04-18T14:05:39.037Z","event":"dry-suburb-create","slug":"melbourne-melton","name":"Melton","city":"Melbourne"}
+{"ts":"2026-04-18T14:05:39.040Z","event":"dry-suburb-create","slug":"melbourne-craigieburn","name":"Craigieburn","city":"Melbourne"}
+{"ts":"2026-04-18T14:05:39.043Z","event":"dry-suburb-create","slug":"melbourne-epping","name":"Epping","city":"Melbourne"}
+{"ts":"2026-04-18T14:05:39.045Z","event":"dry-suburb-create","slug":"melbourne-whittlesea","name":"Whittlesea","city":"Melbourne"}
+{"ts":"2026-04-18T14:05:39.048Z","event":"dry-suburb-create","slug":"melbourne-berwick","name":"Berwick","city":"Melbourne"}
+{"ts":"2026-04-18T14:05:39.050Z","event":"dry-suburb-create","slug":"melbourne-pakenham","name":"Pakenham","city":"Melbourne"}
+{"ts":"2026-04-18T14:05:39.052Z","event":"dry-suburb-create","slug":"melbourne-narre-warren","name":"Narre Warren","city":"Melbourne"}

@@ -1,0 +1,114 @@
+{
+  "kind": "collectionType",
+  "collectionName": "venue_owners",
+  "info": {
+    "singularName": "venue-owner",
+    "pluralName": "venue-owners",
+    "displayName": "Venue Owner",
+    "description": "B2B premium listings — operators owning one or more venues"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "businessName": {
+      "type": "string",
+      "required": true,
+      "unique": true
+    },
+    "abn": {
+      "type": "string",
+      "unique": true
+    },
+    "ownerName": {
+      "type": "string",
+      "required": true
+    },
+    "email": {
+      "type": "email",
+      "required": true,
+      "unique": true
+    },
+    "phone": {
+      "type": "string",
+      "required": true
+    },
+    "venues": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::venue.venue",
+      "mappedBy": "owner"
+    },
+    "subscriptionStatus": {
+      "type": "enumeration",
+      "enum": ["free", "premium", "enterprise", "cancelled"],
+      "default": "free"
+    },
+    "subscriptionTier": {
+      "type": "enumeration",
+      "enum": ["basic", "professional", "premium"],
+      "default": "basic"
+    },
+    "subscriptionStartDate": {
+      "type": "date"
+    },
+    "subscriptionEndDate": {
+      "type": "date"
+    },
+    "billingEmail": {
+      "type": "email"
+    },
+    "billingAddress": {
+      "type": "text"
+    },
+    "verified": {
+      "type": "boolean",
+      "default": false
+    },
+    "verificationStatus": {
+      "type": "enumeration",
+      "enum": ["pending", "verified", "rejected"],
+      "default": "pending"
+    },
+    "user": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "plugin::users-permissions.user"
+    },
+    "totalViews30d": {
+      "type": "integer",
+      "default": 0
+    },
+    "totalLeadClicks30d": {
+      "type": "integer",
+      "default": 0
+    },
+    "totalBookingClicks30d": {
+      "type": "integer",
+      "default": 0
+    },
+    "lastAnalyticsRefresh": {
+      "type": "datetime"
+    },
+    "stripeCustomerId": {
+      "type": "string",
+      "private": true
+    },
+    "stripeSubscriptionId": {
+      "type": "string",
+      "private": true
+    },
+    "notifyOnNewReview": {
+      "type": "boolean",
+      "default": true
+    },
+    "notifyWeeklyDigest": {
+      "type": "boolean",
+      "default": true
+    },
+    "notifyEmail": {
+      "type": "email"
+    }
+  }
+}

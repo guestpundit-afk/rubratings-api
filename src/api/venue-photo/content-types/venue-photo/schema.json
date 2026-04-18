@@ -1,0 +1,54 @@
+{
+  "kind": "collectionType",
+  "collectionName": "venue_photos",
+  "info": {
+    "singularName": "venue-photo",
+    "pluralName": "venue-photos",
+    "displayName": "Venue Photo",
+    "description": "Google Places photo references — lazy fetched, re-checked monthly per ToS"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "venue": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::venue.venue",
+      "required": true
+    },
+    "googlePhotoReference": {
+      "type": "text"
+    },
+    "url": {
+      "type": "text"
+    },
+    "alt": {
+      "type": "string"
+    },
+    "isPrimary": {
+      "type": "boolean",
+      "default": false
+    },
+    "sortOrder": {
+      "type": "integer",
+      "default": 0
+    },
+    "width": {
+      "type": "integer"
+    },
+    "height": {
+      "type": "integer"
+    },
+    "source": {
+      "type": "enumeration",
+      "enum": ["google_places", "venue_supplied", "editorial"],
+      "required": true,
+      "default": "google_places"
+    },
+    "fetchedAt": {
+      "type": "datetime"
+    }
+  }
+}
