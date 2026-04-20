@@ -691,6 +691,9 @@ export interface ApiReviewReview extends Struct.CollectionTypeSchema {
     createdAt: Schema.Attribute.DateTime;
     createdBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
       Schema.Attribute.Private;
+    emailToken: Schema.Attribute.String & Schema.Attribute.Private;
+    emailTokenExpiry: Schema.Attribute.DateTime & Schema.Attribute.Private;
+    emailVerifiedAt: Schema.Attribute.DateTime & Schema.Attribute.Private;
     helpful: Schema.Attribute.Integer & Schema.Attribute.DefaultTo<0>;
     locale: Schema.Attribute.String & Schema.Attribute.Private;
     localizations: Schema.Attribute.Relation<
