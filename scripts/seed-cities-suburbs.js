@@ -47,6 +47,7 @@ function kebab(s) {
 const CITY_META = {
   Sydney:    { state: 'NSW', timezone: 'Australia/Sydney',    centroidLat: -33.8688, centroidLng: 151.2093 },
   Melbourne: { state: 'VIC', timezone: 'Australia/Melbourne', centroidLat: -37.8136, centroidLng: 144.9631 },
+  Brisbane:  { state: 'QLD', timezone: 'Australia/Brisbane',  centroidLat: -27.4698, centroidLng: 153.0251 },
 };
 
 (async () => {

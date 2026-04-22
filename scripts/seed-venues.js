@@ -63,8 +63,12 @@ function kebab(s) {
     .replace(/^-|-$/g, '');
 }
 
+function isSyntheticPlaceId(placeId) {
+  return !placeId || placeId.startsWith('bri-') || placeId.startsWith('syn-');
+}
+
 async function placeDetails(placeId) {
-  if (NO_PLACES) return null;
+  if (NO_PLACES || isSyntheticPlaceId(placeId)) return null;
   const res = await fetch(`https://places.googleapis.com/v1/places/${placeId}`, {
     headers: { 'X-Goog-Api-Key': PLACES_KEY, 'X-Goog-FieldMask': FIELD_MASK },
   });
@@ -78,7 +82,8 @@ async function placeDetails(placeId) {
 function buildVenueData(p, details, cityId, suburbId) {
   const tier = /^[ABC]$/.test(p.tier) ? p.tier : 'coverage-only';
   const source = p.source === 'places-coverage-fill' ? 'google-maps' : 'brand-alignment-2026';
-  const timezone = p.city === 'Sydney' ? 'Australia/Sydney' : 'Australia/Melbourne';
+  const timezoneMap = { Sydney: 'Australia/Sydney', Melbourne: 'Australia/Melbourne', Brisbane: 'Australia/Brisbane' };
+  const timezone = timezoneMap[p.city] ?? 'Australia/Sydney';
   const descriptionParts = [];
   if (p.services) descriptionParts.push(`**Services:** ${p.services}`);
   if (p.brandProfile) descriptionParts.push(p.brandProfile);
@@ -96,7 +101,7 @@ function buildVenueData(p, details, cityId, suburbId) {
     city: cityId,
     latitude: details?.location?.latitude ?? null,
     longitude: details?.location?.longitude ?? null,
-    googlePlaceId: p.placeId,
+    googlePlaceId: isSyntheticPlaceId(p.placeId) ? undefined : p.placeId,
     phone: p.phone || undefined,
     hours: { hoursText: p.hoursRaw, timezone },
     tier,
@@ -167,9 +172,11 @@ function buildPhotoData(venueDocId, photo, index) {
       const details = await placeDetails(p.placeId);
       const data = buildVenueData(p, details, cityId, suburbId);
 
-      // Idempotency: match on googlePlaceId across all statuses
+      // Idempotency: match on googlePlaceId for real IDs; name+suburb for synthetic
       const existing = await instance.documents('api::venue.venue').findMany({
-        filters: { googlePlaceId: { $eq: p.placeId } },
+        filters: isSyntheticPlaceId(p.placeId)
+          ? { name: { $eq: p.name }, suburb: { slug: { $eq: `${kebab(p.city)}-${kebab(p.suburb)}` } } }
+          : { googlePlaceId: { $eq: p.placeId } },
         pagination: { pageSize: 1 },
         status: 'published',
       });
